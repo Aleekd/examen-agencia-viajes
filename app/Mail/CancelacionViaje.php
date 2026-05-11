@@ -23,7 +23,7 @@ class CancelacionViaje extends Mailable
     public function content(): Content
     {
         return new Content(
-            markdown: 'emails.cancelacion', // Usamos markdown como pide el RF-25
+            markdown: 'emails.cancelacion', 
         );
     }
 }

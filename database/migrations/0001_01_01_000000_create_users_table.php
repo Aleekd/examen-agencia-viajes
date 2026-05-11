@@ -17,8 +17,7 @@ return new class extends Migration {
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->string('role')->default('user'); // admin o user
-            $table->string('phone')->nullable(); // Campo obligatorio según el PDF
-            $table->rememberToken();
+            $table->string('phone')->nullable(); 
             $table->timestamps();
         });
 

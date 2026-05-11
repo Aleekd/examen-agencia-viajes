@@ -8,7 +8,7 @@
             <div class="bg-white p-8 border border-gray-200">
                 <form action="{{ route('admin.destinos.update', $destino) }}" method="POST">
                     @csrf
-                    @method('PUT') <!-- OBLIGATORIO para editar en Laravel -->
+                    @method('PUT') 
 
                     <div class="mb-6">
                         <label class="block text-sm font-bold uppercase mb-2">Nombre</label>

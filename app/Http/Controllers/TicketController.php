@@ -20,7 +20,7 @@ class TicketController extends Controller
 
         // Generar el PDF usando una vista dedicada
         $pdf = Pdf::loadView('tickets.pdf', compact('reservacion'))
-                  ->setPaper('a4', 'portrait'); // Tamaño A4 según RF-28
+                  ->setPaper('a4', 'portrait'); 
 
         return $pdf->download('Ticket-'.$reservacion->folio.'.pdf');
     }

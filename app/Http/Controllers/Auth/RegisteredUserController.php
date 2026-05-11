@@ -47,7 +47,7 @@ class RegisteredUserController extends Controller
         'password' => Hash::make($request->password),
     ]);
     // Enviar correo de bienvenida
-    // BIEN (Coincide con el nombre de tu clase en App\Mail\BienvenidaUsuario)
+    // BIEN 
 Mail::to($user->email)->send(new \App\Mail\BienvenidaUsuario($user));
     event(new Registered($user));
 
